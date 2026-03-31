@@ -1,0 +1,52 @@
+{
+  "name": "laperla-next",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "supabase:setup": "node scripts/setup-supabase.mjs",
+    "setup": "node scripts/setup-all.mjs",
+    "setup:db": "node scripts/setup-db-pg.mjs",
+    "db:apply-asama2": "node scripts/apply-asama2-schema.mjs",
+    "db:apply-asama4": "node scripts/apply-asama4-schema.mjs",
+    "db:apply-asama5": "node scripts/apply-asama5-schema.mjs",
+    "check:asama4": "node scripts/check-asama4-applied.mjs",
+    "setup:storage": "node scripts/setup-storage.mjs",
+    "auth:set-redirect-url": "node scripts/set-auth-redirect-url.mjs",
+    "auth:set-twilio": "node scripts/set-twilio-phone-auth.mjs",
+    "auth:setup-twilio-full": "node scripts/setup-twilio-messaging-service.mjs",
+    "auth:test-otp": "node scripts/enable-sms-test-otp.mjs",
+    "vercel:env": "node scripts/sync-vercel-env.mjs",
+    "db:backfill-image-url": "node scripts/backfill-products-image-url.mjs"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^5.2.2",
+    "@supabase/ssr": "^0.9.0",
+    "@supabase/supabase-js": "^2.99.3",
+    "@tailwindcss/postcss": "^4.1.8",
+    "clsx": "^2.1.1",
+    "dotenv": "^17.3.1",
+    "next": "16.2.1",
+    "pg": "^8.20.0",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "react-hook-form": "^7.72.0",
+    "recharts": "^3.8.1",
+    "resend": "^4.0.1",
+    "tailwind-merge": "^3.0.2",
+    "tailwindcss": "^4.1.8",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.1",
+    "typescript": "^5",
+    "vercel": "^50.37.3"
+  }
+}

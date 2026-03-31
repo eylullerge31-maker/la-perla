@@ -1,0 +1,10 @@
+LA PERLA - Proje klasoru
+
+1) Eski bilgisayardaki La Perla proje dosyalarini bu klasore kopyala:
+   C:\Users\packardbell\Desktop\La Perla
+
+2) Kopyalama bitince GitHub'a yuklemek icin masaustundeki su dosyayi calistir:
+   LaPerla_GitHuba_Yukle.ps1
+
+3) Script "La Perla proje klasoru yolu" sorunca Enter'a bas (varsayilan bu klasor).
+
